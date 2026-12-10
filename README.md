@@ -1,5 +1,6 @@
 # 🛡️ USB Shortcut Virus Fixer
-[English] | [Русский](README_ru.md)
+
+🇬🇧 [English] | 🇷🇺 [Русский](README_ru.md)
 
 This simple `.bat` script is designed to fight the classic USB worm that hides your real files on a flash drive and leaves shortcuts instead (Shortcut Virus / LNK Virus). 
 
@@ -14,7 +15,7 @@ The script requires no installation, doesn't touch the registry, works on any Wi
 
 ## 🚀 How to Use
 
-1. Download the `fix.bat` file from this repository (or create a text file, paste the code, and save it as `fix.bat` with ANSI or UTF-8 encoding).
+1. 👉 **[Download fix.bat](fix.bat)** (or create a text file, paste the code from the file, and save it as `fix.bat` with ANSI or UTF-8 encoding).
 2. Plug the infected USB drive or external HDD into your computer.
 3. Run `fix.bat` (preferably as Administrator — right-click -> "Run as administrator").
 4. A black console window will appear with a list of available drives (the system drive C: is intentionally hidden so you don't accidentally mess up your Windows).
