@@ -1,6 +1,6 @@
 # 🛡️ USB Shortcut Virus Fixer
 
-🇬🇧 [English] | 🇷🇺 [Русский](README_ru.md)
+🇬🇧 [English] | 🇷🇺 [Русский](README_RU.md)
 
 This simple `.bat` script is designed to fight the classic USB worm that hides your real files on a flash drive and leaves shortcuts instead (Shortcut Virus / LNK Virus). 
 
